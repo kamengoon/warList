@@ -1,0 +1,1 @@
+Given the sheer number of wars—and if we include localized conflicts, the number would likely be astronomical—and assuming they are unavoidable in the future, is it wrong to suggest that war and killing might be indispensable acts for humanity? Is it immoral?
